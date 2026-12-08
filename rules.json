@@ -1,0 +1,190 @@
+{
+  "_note": "One entry per post. code = the part after /reel/ in the post link. word = the comment word in the caption. dm is the plan sent after the follow check (max 640 characters), with up to 3 link buttons.",
+  "opening": "سلام 🌸 برای دریافت فایل، روی دکمه‌ی زیر بزن 👇",
+  "opening_button": "دریافت فایل",
+  "gate": "سلام! برای اینکه برنامه برات بیاد، اول پیج رو فالو کن، بعد دکمه‌ی زیر رو بزن 👇",
+  "gate_button": "فالو کردم",
+  "gate_again": "هنوز فالوت رو نمی‌بینم 🤔 یه بار دیگه چک کن فالو شده باشه، بعد دوباره دکمه رو بزن 👇",
+  "replies": [
+    "فرستادم تو دایرکت 📩 اگه نبود، Message Requests رو چک کن",
+    "برنامه رفت تو دایرکتت 🙂",
+    "ارسال شد! دایرکتت رو ببین 📬"
+  ],
+  "exclude": [],
+  "posts": [
+    {
+      "id": "nila-01",
+      "code": "DgnGy7Sp1N3",
+      "word": "سرسیاه",
+      "keywords": [
+        "سرسیاه",
+        "سر سیاه",
+        "سیرسیاه",
+        "سیر سیاه",
+        "سرسياه",
+        "سیاه",
+        "سياه",
+        "سیا",
+        "سرس",
+        "سر س",
+        "سرسی",
+        "سیاہ",
+        "برنامه",
+        "پلن",
+        "sarsiyah",
+        "sar siyah",
+        "sarsiah",
+        "sar siah",
+        "sirsiyah",
+        "sir siyah",
+        "sirsiah",
+        "siyah",
+        "siah",
+        "siya",
+        "sarsi",
+        "black",
+        "plan",
+        "barname"
+      ],
+      "dm": "اینم خلاصه‌ی برنامه‌ی سرسیاه 👇\n\n۱. فشار نده؛ رد قرمز و قهوه‌ای می‌ذاره\n۲. شب‌ها شوینده‌ی سالیسیلیک اسید ۲ درصد، یه دقیقه روی پوست بمونه\n۳. صبح‌ها ضدآفتاب SPF ۳۰ یا بیشتر، حتی وقتی هوا ابریه\n\nبرنامه‌ی ۷ مرحله‌ای رو توی تلگرام بگیر. برنامه‌ی کامل درمانی و همه‌ی جزئیات توی سایت کلینیکه 👇",
+      "buttons": [
+        {
+          "title": "اطلاعات بیشتر",
+          "url": "https://t.me/NovaBeautyClinicBot?start=blackheads"
+        },
+        {
+          "title": "برنامه‌ی کامل درمانی",
+          "url": "https://www.novabeautyclinic.com/post/blackheads-guide-fa"
+        }
+      ]
+    },
+    {
+      "id": "sayare-01",
+      "code": "Dgn4HYAKacP",
+      "word": "بو",
+      "keywords": [
+        "بو",
+        "دهن",
+        "برنامه",
+        "پلن",
+        "boo",
+        "bu",
+        "dahan",
+        "bad breath",
+        "plan",
+        "barname"
+      ],
+      "dm": "اینم خلاصه‌ی برنامه‌ی بوی خوب دهن 👇\n\n۱. صبح و شب دو دقیقه مسواک، با خمیردندون فلورایددار\n۲. هر شب نخ دندون\n۳. هر صبح زبونت رو تمیز کن\n\nبرنامه‌ی ۷ مرحله‌ای رو توی تلگرام بگیر. برنامه‌ی کامل درمانی و همه‌ی جزئیات توی سایت کلینیکه 👇",
+      "buttons": [
+        {
+          "title": "اطلاعات بیشتر",
+          "url": "https://t.me/NovaBeautyClinicBot?start=boo"
+        },
+        {
+          "title": "برنامه‌ی کامل درمانی",
+          "url": "https://www.novabeautyclinic.com/post/bad-breath-halitosis-guide-fa"
+        }
+      ]
+    },
+    {
+      "id": "react-03",
+      "code": "DgqDKoLBUJX",
+      "word": "بوستر",
+      "keywords": [
+        "بوستر",
+        "بوسـتر",
+        "بستر",
+        "بوس",
+        "بوست",
+        "اسکین",
+        "اسکین بوستر",
+        "اسکینبوستر",
+        "پروفایلو",
+        "جوانسازی",
+        "برنامه",
+        "پلن",
+        "booster",
+        "boster",
+        "buster",
+        "bustr",
+        "skin booster",
+        "skinbooster",
+        "profhilo",
+        "plan",
+        "barname"
+      ],
+      "dm": "اینم خلاصه‌ی برنامه‌ی اسکین بوستر 👇\n\n۱. اسکین بوستر کیفیت پوستو درست می‌کنه، نه شکل صورتو؛ لیفت نمی‌کنه و پف زیر چشمو نمی‌بره\n۲. گرون‌تر یعنی بهتر نیست؛ هر محصول برای یه کار ساخته شده\n۳. قبل از تزریق، جعبه رو جلوت باز کنن؛ هولوگرام و شماره‌ی سری رو ببین\n\nبرنامه‌ی ۷ مرحله‌ای رو توی تلگرام بگیر. راهنمای کامل درمانی و همه‌ی جزئیات توی سایت کلینیکه 👇",
+      "buttons": [
+        {
+          "title": "اطلاعات بیشتر",
+          "url": "https://t.me/NovaBeautyClinicBot?start=booster"
+        },
+        {
+          "title": "برنامه‌ی کامل درمانی",
+          "url": "https://www.novabeautyclinic.com/post/skin-boosters-guide-fa"
+        }
+      ]
+    },
+    {
+      "id": "clay-01",
+      "code": "DgqPPwahKkl",
+      "word": "فیلر",
+      "keywords": [
+        "فیلر",
+        "فيلر",
+        "فلیر",
+        "فیل",
+        "برنامه",
+        "پلن",
+        "filer",
+        "filler",
+        "fil",
+        "plan",
+        "barname"
+      ],
+      "dm": "اینم خلاصه‌ی برنامه‌ی فیلر درست 👇\n\n۱. دو هفته صبر کن تا ورم بخوابه، بعد درباره‌ی بیشتر تصمیم بگیر\n۲. «یکی دیگه» نه؛ قبل از هر تزریق دوباره، معاینه\n۳. درد شدید، یا سفید و کبود شدن پوست بعد از تزریق؟ همون لحظه خبر بده\n\nبرنامه‌ی ۷ مرحله‌ای رو توی تلگرام بگیر. برنامه‌ی کامل درمانی و همه‌ی جزئیات توی سایت کلینیکه 👇",
+      "buttons": [
+        {
+          "title": "اطلاعات بیشتر",
+          "url": "https://t.me/NovaBeautyClinicBot?start=filler"
+        },
+        {
+          "title": "برنامه‌ی کامل درمانی",
+          "url": "https://www.novabeautyclinic.com/post/overfilled-face-filler-guide-fa"
+        }
+      ]
+    },
+    {
+      "id": "sayare-02",
+      "code": "DgsYr9bh8bP",
+      "word": "انرژی",
+      "keywords": [
+        "انرژی",
+        "انرژي",
+        "انرژ",
+        "انرزی",
+        "خستگی",
+        "خسته",
+        "برنامه",
+        "پلن",
+        "energy",
+        "enerji",
+        "enerzhi",
+        "khaste",
+        "plan",
+        "barname"
+      ],
+      "dm": "اینم خلاصه‌ی برنامه‌ی انرژی 👇\n\n۱. هر شب سر یه ساعت بخواب، ۷ تا ۹ ساعت\n۲. صبحونه با پروتئین و فیبر، نه شیرینی\n۳. هر روز ۱۰ دقیقه بیرون زیر نور روز\n\nبرنامه‌ی ۷ مرحله‌ای رو توی تلگرام بگیر. برنامه‌ی کامل درمانی و همه‌ی جزئیات توی سایت کلینیکه 👇",
+      "buttons": [
+        {
+          "title": "اطلاعات بیشتر",
+          "url": "https://t.me/NovaBeautyClinicBot?start=energy"
+        },
+        {
+          "title": "برنامه‌ی کامل درمانی",
+          "url": "https://www.novabeautyclinic.com/post/chronic-tiredness-guide-fa"
+        }
+      ]
+    }
+  ]
+}

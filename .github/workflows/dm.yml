@@ -1,0 +1,38 @@
+name: comment-to-DM
+on:
+  schedule:
+    - cron: "4,19,34,49 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Override config for this run: dry_run or live"
+        type: choice
+        options: ["", "dry_run", "live"]
+        default: ""
+      keep_sweeping:
+        description: "Stay alive and sweep every 15 min for 5.5 hours"
+        type: boolean
+        default: true
+concurrency:
+  group: dm
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  dm:
+    runs-on: ubuntu-latest
+    # GitHub's cron often does not fire, so a run that does stays alive and
+    # sweeps on its own clock (same fix as dana-autopilot, 9 Nov 2026).
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sweep comments and send DMs
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          DM_MODE: ${{ inputs.mode }}
+          SWEEP_EVERY_MIN: ${{ (github.event_name == 'schedule' || inputs.keep_sweeping) && '15' || '0' }}
+          SWEEP_BUDGET_MIN: "330"
+        run: bash scripts/sweep.sh

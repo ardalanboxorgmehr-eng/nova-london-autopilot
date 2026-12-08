@@ -1,0 +1,9 @@
+{
+  "api_version": "v25.0",
+  "handle": "novabeautyclinic.london",
+  "dm": {
+    "mode": "dry_run",
+    "start_at": "2026-12-06T14:00:00+0000",
+    "_note": "dry_run only logs. Set live once the token and the worker are in."
+  }
+}
